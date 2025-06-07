@@ -1,0 +1,84 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>com.clb.ToolsBox</id>
+
+    <!-- Public plugin name should be written in Title Case.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
+    <name>ToolsBox</name>
+
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor email="1529097251@qq.com" url="https://www.dxmwl.com">常利兵</vendor>
+
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
+    <description><![CDATA[
+<h2>Welcome to ToolsBox Plugin</h2>
+<p><strong>ToolsBox</strong> is a multi-functional utility plugin designed for developers, integrated directly into IntelliJ IDEA. It helps you quickly perform common coding conversions, debugging, and formatting tasks during your daily development workflow.</p>
+
+<h3>Key Features</h3>
+<ul>
+  <li>✅ JSON Formatter: Beautify messy JSON data with one click to improve readability</li>
+  <li>✅ Base64 Encode/Decode: Convert strings to Base64 and vice versa</li>
+  <li>✅ Timestamp Converter: Convert between timestamps and human-readable dates back and forth</li>
+  <li>✅ Display current time and timestamp with copy support</li>
+  <li>✅ More tools are being added continuously...</li>
+</ul>
+
+<h3>How to Use</h3>
+<ol>
+  <li>After installing the plugin, open the <strong>ToolsBox</strong> panel from the right-hand sidebar in IntelliJ IDEA</li>
+  <li>Select the tool you want to use</li>
+  <li>Input your content and click the corresponding button to perform conversion or formatting</li>
+</ol>
+
+<h3>Contact Us</h3>
+<p>If you have any suggestions, questions, or need custom features, feel free to reach out:</p>
+<ul>
+  <li>📧 Email: <a href="mailto:1529097251@qq.com">1529097251@qq.com</a></li>
+  <li>🌐 Website: <a href="https://www.dxmwl.com" target="_blank">https://www.dxmwl.com</a></li>
+  <li>🐙 GitHub: <a href="https://github.com/clbdream" target="_blank">https://github.com/clbdream</a></li>
+  <li>💬 weChat: dxmcpjl</li>
+</ul>
+
+<h2>欢迎使用 ToolsBox 插件</h2>
+<p><strong>ToolsBox</strong> 是一款专为开发者设计的多功能工具集合插件，集成在 IntelliJ IDEA 中，帮助你在日常开发中快速完成各种编码转换、调试与格式化任务。</p>
+
+<h3>功能列表</h3>
+<ul>
+  <li>✅ JSON 格式化：一键美化杂乱的 JSON 数据，提升可读性</li>
+  <li>✅ Base64 编码/解码：支持字符串与 Base64 的双向转换</li>
+  <li>✅ 时间戳转换：支持时间戳与日期之间的相互转换，并提供当前时间和时间戳展示</li>
+  <li>✅ 持续更新更多实用工具...</li>
+</ul>
+
+<h3>使用方法</h3>
+<ol>
+  <li>安装插件后，在右侧工具栏找到并打开 <strong>ToolsBox</strong> 面板</li>
+  <li>选择你想要使用的工具</li>
+  <li>输入内容并点击操作按钮即可完成转换或格式化</li>
+</ol>
+
+<h3>联系我们</h3>
+<p>如果你有任何建议、问题或需要定制功能，请通过以下方式联系我们：</p>
+<ul>
+  <li>📧 邮箱：<a href="mailto:1529097251@qq.com">1529097251@qq.com</a></li>
+  <li>🌐 官网：<a href="https://www.dxmwl.com" target="_blank">https://www.dxmwl.com</a></li>
+  <li>🐙 GitHub：<a href="https://github.com/clbdream" target="_blank">https://github.com/clbdream</a></li>
+  <li>💬 微信：dxmcpjl</li>
+</ul>
+]]></description>
+
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <!-- Extension points defined by the plugin.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="ToolsBox" anchor="right" factoryClass="com.clb.toolsbox.factory.MyToolWindowFactory"
+                    icon="/META-INF/pluginIcon.svg"/>
+    </extensions>
+</idea-plugin>
