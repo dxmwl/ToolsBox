@@ -183,12 +183,10 @@ public class SidebarToolPanel extends JPanel {
 
             JLabel nameLabel = new JLabel(item.getName());
             nameLabel.setFont(nameLabel.getFont().deriveFont(Font.BOLD, 16f));
-            nameLabel.setForeground(JBColor.WHITE);
             nameLabel.setAlignmentX(Component.LEFT_ALIGNMENT);
 
             JLabel descLabel = new JLabel(item.getDescription());
             descLabel.setFont(descLabel.getFont().deriveFont(12f));
-            descLabel.setForeground(JBColor.WHITE);
             descLabel.setAlignmentX(Component.LEFT_ALIGNMENT);
 
             textPanel.add(nameLabel);
@@ -200,7 +198,6 @@ public class SidebarToolPanel extends JPanel {
             enterButton.setContentAreaFilled(false);
             enterButton.setBorderPainted(false);
             enterButton.setFocusPainted(false);
-            enterButton.setForeground(JBColor.WHITE);
             enterButton.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 16));
             enterButton.addActionListener(e -> {
                 System.out.println("进入 " + item.getName());
