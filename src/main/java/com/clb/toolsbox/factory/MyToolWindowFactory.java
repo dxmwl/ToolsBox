@@ -23,9 +23,7 @@ public class MyToolWindowFactory implements ToolWindowFactory {
         SidebarToolPanel sidebarPanel = new SidebarToolPanel();
 
         // 获取 ContentFactory 实例
-        ContentFactory contentFactory = ContentFactory.SERVICE.getInstance();
-        Content content = contentFactory.createContent(sidebarPanel, "", false);
-
+        Content content = ContentFactory.getInstance().createContent(sidebarPanel, "", false);
         // 将内容添加到 ToolWindow 中
         toolWindow.getContentManager().addContent(content);
     }
