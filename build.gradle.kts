@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.clb"
-version = "1.0-SNAPSHOT"
+version = "1.0.1-SNAPSHOT"
 
 repositories {
     mavenCentral()
@@ -44,4 +44,7 @@ tasks {
     publishPlugin {
         token.set(System.getenv("PUBLISH_TOKEN"))
     }
+}
+dependencies {
+    implementation("org.bouncycastle:bcprov-jdk15on:1.70")
 }

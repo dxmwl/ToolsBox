@@ -20,6 +20,10 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_BASE64_ENCODE = 2;
     //时间戳转换
     private final Integer TOOLS_ID_TIMESTAMP_CONVERSION = 3;
+    //AES加解密
+    private final Integer TOOLS_ID_ENCRYPTION_AES = 4;
+    //RSA加解密
+    private final Integer TOOLS_ID_ENCRYPTION_RSA = 5;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -103,6 +107,8 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_JSON_FORMAT, "JSON 格式化", "美化和格式化 JSON 数据"));
         allTools.add(new ToolItem(TOOLS_ID_BASE64_ENCODE, "Base64 编码/解码", "对字符串进行 Base64 编码或解码"));
         allTools.add(new ToolItem(TOOLS_ID_TIMESTAMP_CONVERSION, "时间戳转换", "将时间戳转换为日期格式"));
+        allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_AES, "AES加解密", "对字符串进行AES加解密"));
+        allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_RSA, "RSA加解密", "对字符串进行RSA加解密"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -145,8 +151,16 @@ public class SidebarToolPanel extends JPanel {
             //Base64编码/解码
             detailPage.showTool(toolItem.getName(), () -> new Base64Tool());
         } else if (TOOLS_ID_TIMESTAMP_CONVERSION.equals(toolItem.getToolsId())) {
-            detailPage.showTool("时间戳转换", () -> new TimestampConvertTool());
-        } else {
+            //时间戳转换
+            detailPage.showTool(toolItem.getName(), () -> new TimestampConvertTool());
+        } else if (TOOLS_ID_ENCRYPTION_AES.equals(toolItem.getToolsId())) {
+            // AES加解密
+            detailPage.showTool(toolItem.getName(), () -> new AesEncryptionTool());
+        } else if (TOOLS_ID_ENCRYPTION_RSA.equals(toolItem.getToolsId())) {
+            // RSA加解密
+            detailPage.showTool(toolItem.getName(), () -> new RSAEncryptionTool());
+        }
+        else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());
         }
         contentPanel.add(detailPage, DETAIL_PAGE);
