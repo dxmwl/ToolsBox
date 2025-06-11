@@ -10,6 +10,27 @@
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor email="1529097251@qq.com" url="https://www.dxmwl.com">常利兵</vendor>
 
+    <change-notes><![CDATA[
+<h3>What's New in This Version:</h3>
+<ul>
+  <li>【New】Real-time Wage Calculator: Calculate income per second, minute, hour, and day based on monthly wage, work days, and working hours</li>
+  <li>【New】AES Encryption/Decryption: Support AES-128/CBC/PKCS5Padding encryption and decryption for strings</li>
+  <li>【New】RSA Encryption/Decryption: Support RSA public/private key encryption and decryption</li>
+  <li>【Optimize】Improved UI interaction experience with response feedback prompts</li>
+  <li>【Fix】Performance issues under large text input in some tools have been resolved</li>
+</ul>
+
+<h3>本次更新内容：</h3>
+<ul>
+  <li>【新增】实时工资计算器：根据月薪、工作天数和每天工时，实时计算每秒/分钟/小时/天的收入</li>
+  <li>【新增】AES 加解密工具：支持对字符串进行 AES-128/CBC/PKCS5Padding 加解密</li>
+  <li>【新增】RSA 加解密工具：支持 RSA 公私钥加解密操作</li>
+  <li>【优化】界面交互体验，增加响应反馈提示</li>
+  <li>【修复】部分工具在大文本量下的性能问题</li>
+</ul>
+]]></change-notes>
+
+
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
