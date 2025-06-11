@@ -24,6 +24,8 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_ENCRYPTION_AES = 4;
     //RSA加解密
     private final Integer TOOLS_ID_ENCRYPTION_RSA = 5;
+    //实时工资计算器
+    private final Integer TOOLS_ID_REAL_TIME_WAGE_CALCULATOR = 6;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -109,6 +111,7 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_TIMESTAMP_CONVERSION, "时间戳转换", "将时间戳转换为日期格式"));
         allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_AES, "AES加解密", "对字符串进行AES加解密"));
         allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_RSA, "RSA加解密", "对字符串进行RSA加解密"));
+        allTools.add(new ToolItem(TOOLS_ID_REAL_TIME_WAGE_CALCULATOR, "实时工资计算器", "把每秒钟挣多少钱显示在屏幕上"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -159,6 +162,9 @@ public class SidebarToolPanel extends JPanel {
         } else if (TOOLS_ID_ENCRYPTION_RSA.equals(toolItem.getToolsId())) {
             // RSA加解密
             detailPage.showTool(toolItem.getName(), () -> new RSAEncryptionTool());
+        }else if (TOOLS_ID_REAL_TIME_WAGE_CALCULATOR.equals(toolItem.getToolsId())) {
+            //实时工资计算器
+            detailPage.showTool(toolItem.getName(), () -> new RealTimeWageCalculator());
         }
         else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());

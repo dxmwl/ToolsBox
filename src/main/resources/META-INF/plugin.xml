@@ -19,11 +19,13 @@
 
 <h3>Key Features</h3>
 <ul>
-  <li>✅ JSON Formatter: Beautify messy JSON data with one click to improve readability</li>
-  <li>✅ Base64 Encode/Decode: Convert strings to Base64 and vice versa</li>
-  <li>✅ Timestamp Converter: Convert between timestamps and human-readable dates back and forth</li>
-  <li>✅ Display current time and timestamp with copy support</li>
-  <li>✅ More tools are being added continuously...</li>
+  <li>✅ JSON formatting: Beautify messy JSON data with one click to improve readability</li>
+  <li>✅ Base64 encoding/decoding: supports bidirectional conversion between strings and Base64</li>
+  <li>✅ Timestamp conversion: Supports the conversion between timestamps and dates, and provides the display of the current time and timestamp</li>
+  <li>✅ Real-time salary calculator: Calculate revenue per second, minute, hour, and day in real time based on monthly salary, number of days worked, and hours worked per day</li>
+  <li>✅ AES encryption and decryption: AES encrypt and decrypt strings</li>
+  <li>✅ RSA encryption and decryption: RSA encryption and decryption of strings</li>
+  <li>✅ Continuously update more useful tools...</li>
 </ul>
 
 <h3>How to Use</h3>
@@ -50,6 +52,9 @@
   <li>✅ JSON 格式化：一键美化杂乱的 JSON 数据，提升可读性</li>
   <li>✅ Base64 编码/解码：支持字符串与 Base64 的双向转换</li>
   <li>✅ 时间戳转换：支持时间戳与日期之间的相互转换，并提供当前时间和时间戳展示</li>
+  <li>✅ 实时工资计算器：根据月薪、工作天数及每天工时，实时计算每秒、分钟、小时、天的收入</li>
+  <li>✅ AES加解密：对字符串进行AES加解密</li>
+  <li>✅ RSA加解密：对字符串进行RSA加解密</li>
   <li>✅ 持续更新更多实用工具...</li>
 </ul>
 
@@ -68,7 +73,8 @@
   <li>🐙 GitHub：<a href="https://github.com/clbdream" target="_blank">https://github.com/clbdream</a></li>
   <li>💬 微信：dxmcpjl</li>
 </ul>
-]]></description>
+]]>
+    </description>
 
 
     <!-- Product and plugin compatibility requirements.

@@ -88,7 +88,7 @@ public class TimestampConvertTool extends JPanel {
 
         // 结果展示区域
         resultLabel = new JLabel(" ");
-        resultLabel.setFont(new Font("微软雅黑", Font.PLAIN, 14));
+        resultLabel.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 14));
         resultLabel.setBorder(BorderFactory.createEmptyBorder(10, 0, 0, 0));
 
         // 复制按钮
