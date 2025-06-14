@@ -26,6 +26,12 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_ENCRYPTION_RSA = 5;
     //实时工资计算器
     private final Integer TOOLS_ID_REAL_TIME_WAGE_CALCULATOR = 6;
+    //MD5
+    private final Integer TOOLS_ID_MD5 = 7;
+    //XML格式化
+    private final Integer TOOLS_ID_XML_FORMAT = 8;
+    //XML和JSON在线互转
+    private final Integer TOOLS_ID_JSON_AND_XML_CONVERT = 9;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -112,6 +118,9 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_AES, "AES加解密", "对字符串进行AES加解密"));
         allTools.add(new ToolItem(TOOLS_ID_ENCRYPTION_RSA, "RSA加解密", "对字符串进行RSA加解密"));
         allTools.add(new ToolItem(TOOLS_ID_REAL_TIME_WAGE_CALCULATOR, "实时工资计算器", "把每秒钟挣多少钱显示在屏幕上"));
+        allTools.add(new ToolItem(TOOLS_ID_MD5, "MD5", "对字符串进行MD5加密"));
+        allTools.add(new ToolItem(TOOLS_ID_XML_FORMAT, "XML 格式化", "美化和格式化 XML 数据"));
+        allTools.add(new ToolItem(TOOLS_ID_JSON_AND_XML_CONVERT, "XML和JSON在线互转", "XML和JSON在线互转"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -165,6 +174,18 @@ public class SidebarToolPanel extends JPanel {
         }else if (TOOLS_ID_REAL_TIME_WAGE_CALCULATOR.equals(toolItem.getToolsId())) {
             //实时工资计算器
             detailPage.showTool(toolItem.getName(), () -> new RealTimeWageCalculator());
+        }
+        else if (TOOLS_ID_MD5.equals(toolItem.getToolsId())) {
+            // MD5
+            detailPage.showTool(toolItem.getName(), () -> new MD5Tool());
+        }
+        else if (TOOLS_ID_XML_FORMAT.equals(toolItem.getToolsId())) {
+            // XML 格式化
+            detailPage.showTool(toolItem.getName(), () -> new XmlFormatTool());
+        }
+        else if (TOOLS_ID_JSON_AND_XML_CONVERT.equals(toolItem.getToolsId())) {
+            // XML和JSON在线互转
+            detailPage.showTool(toolItem.getName(), () -> new JsonAndXmlConvertTool());
         }
         else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());

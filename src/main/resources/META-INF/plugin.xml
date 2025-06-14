@@ -5,7 +5,7 @@
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
-    <name>DevToolsBox</name>
+    <name>Tools Box</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor email="1529097251@qq.com" url="https://www.dxmwl.com">常利兵</vendor>
@@ -16,6 +16,8 @@
   <li>【New】Real-time Wage Calculator: Calculate income per second, minute, hour, and day based on monthly wage, work days, and working hours</li>
   <li>【New】AES Encryption/Decryption: Support AES-128/CBC/PKCS5Padding encryption and decryption for strings</li>
   <li>【New】RSA Encryption/Decryption: Support RSA public/private key encryption and decryption</li>
+  <li>【New】XML Formatting: Beautify messy XML data with one click to improve readability</li>
+  <li>【New】XML/JSON Conversion: Supports bidirectional conversion between XML and JSON formats</li>
   <li>【Optimize】Improved UI interaction experience with response feedback prompts</li>
   <li>【Fix】Performance issues under large text input in some tools have been resolved</li>
 </ul>
@@ -25,6 +27,8 @@
   <li>【新增】实时工资计算器：根据月薪、工作天数和每天工时，实时计算每秒/分钟/小时/天的收入</li>
   <li>【新增】AES 加解密工具：支持对字符串进行 AES-128/CBC/PKCS5Padding 加解密</li>
   <li>【新增】RSA 加解密工具：支持 RSA 公私钥加解密操作</li>
+  <li>【新增】XML 格式化工具：一键美化杂乱的 XML 数据，提升可读性</li>
+  <li>【新增】XML/JSON 互转工具：支持 XML 与 JSON 格式的双向转换</li>
   <li>【优化】界面交互体验，增加响应反馈提示</li>
   <li>【修复】部分工具在大文本量下的性能问题</li>
 </ul>
@@ -46,6 +50,9 @@
   <li>✅ Real-time salary calculator: Calculate revenue per second, minute, hour, and day in real time based on monthly salary, number of days worked, and hours worked per day</li>
   <li>✅ AES encryption and decryption: AES encrypt and decrypt strings</li>
   <li>✅ RSA encryption and decryption: RSA encryption and decryption of strings</li>
+  <li>✅ XML formatting: Beautify messy XML data with one click to improve readability</li>
+  <li>✅ XML/JSON conversion: Supports bidirectional conversion between XML and JSON formats</li>
+  <li>✅ MD5 hashing: Generate MD5 hash values for strings and verify hashes</li>
   <li>✅ Continuously update more useful tools...</li>
 </ul>
 
@@ -76,6 +83,9 @@
   <li>✅ 实时工资计算器：根据月薪、工作天数及每天工时，实时计算每秒、分钟、小时、天的收入</li>
   <li>✅ AES加解密：对字符串进行AES加解密</li>
   <li>✅ RSA加解密：对字符串进行RSA加解密</li>
+  <li>✅ XML 格式化：一键美化杂乱的 XML 数据，提升可读性</li>
+  <li>✅ XML/JSON 互转：支持 XML 与 JSON 格式的双向转换</li>
+  <li>✅ MD5哈希计算：生成字符串的MD5哈希值并支持验证</li>
   <li>✅ 持续更新更多实用工具...</li>
 </ul>
 
@@ -96,7 +106,6 @@
 </ul>
 ]]>
     </description>
-
 
     <!-- Product and plugin compatibility requirements.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->

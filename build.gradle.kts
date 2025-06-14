@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.clb"
-version = "1.2.1"
+version = "1.3.0"
 
 repositories {
     mavenCentral()
@@ -47,4 +47,5 @@ tasks {
 }
 dependencies {
     implementation("org.bouncycastle:bcprov-jdk15on:1.70")
+    implementation("org.json:json:20210307")
 }
