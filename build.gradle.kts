@@ -44,8 +44,12 @@ tasks {
     publishPlugin {
         token.set(System.getenv("PUBLISH_TOKEN"))
     }
+
+    jar {
+        // 打包所有 runtimeClasspath 中的依赖进插件 JAR
+        from(configurations.runtimeClasspath.get().map { if (it.isDirectory) it else zipTree(it) })
+    }
 }
 dependencies {
-    implementation("org.bouncycastle:bcprov-jdk15on:1.70")
     implementation("org.json:json:20210307")
 }
