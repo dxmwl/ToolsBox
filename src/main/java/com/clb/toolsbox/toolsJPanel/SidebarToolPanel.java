@@ -36,6 +36,10 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_REGULAR_EXPRESSION = 10;
     //正则表达式语法速查
     private final Integer TOOLS_ID_REGULAR_EXPRESSION_GUIDE = 11;
+    //html特殊字符表
+    private final Integer TOOLS_ID_HTML_SPECIAL_CHARACTERS = 12;
+    //http状态码
+    private final Integer TOOLS_ID_HTTP_STATUS_CODE = 13;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -127,6 +131,8 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_JSON_AND_XML_CONVERT, "XML和JSON在线互转", "XML和JSON在线互转"));
         allTools.add(new ToolItem(TOOLS_ID_REGULAR_EXPRESSION, "正则表达式工具", "对字符串进行正则表达式匹配"));
         allTools.add(new ToolItem(TOOLS_ID_REGULAR_EXPRESSION_GUIDE, "正则表达式语法速查", "正则表达式语法速查"));
+        allTools.add(new ToolItem(TOOLS_ID_HTML_SPECIAL_CHARACTERS, "html特殊字符表", "html特殊字符表"));
+        allTools.add(new ToolItem(TOOLS_ID_HTTP_STATUS_CODE, "http状态码", "http状态码"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -200,6 +206,14 @@ public class SidebarToolPanel extends JPanel {
         else if (TOOLS_ID_REGULAR_EXPRESSION_GUIDE.equals(toolItem.getToolsId())) {
             // 正则表达式语法速查
             detailPage.showTool(toolItem.getName(), () -> new QuickLookAtRegularExpressionSyntaxTool());
+        }
+        else if (TOOLS_ID_HTML_SPECIAL_CHARACTERS.equals(toolItem.getToolsId())) {
+            // html特殊字符表
+            detailPage.showTool(toolItem.getName(), () -> new HtmlSpecialCharactersTool());
+        }
+        else if (TOOLS_ID_HTTP_STATUS_CODE.equals(toolItem.getToolsId())) {
+            // http状态码
+            detailPage.showTool(toolItem.getName(), () -> new HttpStatusCodeTool());
         }
         else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());
