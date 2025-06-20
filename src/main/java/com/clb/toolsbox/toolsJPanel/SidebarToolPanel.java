@@ -32,6 +32,10 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_XML_FORMAT = 8;
     //XML和JSON在线互转
     private final Integer TOOLS_ID_JSON_AND_XML_CONVERT = 9;
+    //正则表达式工具
+    private final Integer TOOLS_ID_REGULAR_EXPRESSION = 10;
+    //正则表达式语法速查
+    private final Integer TOOLS_ID_REGULAR_EXPRESSION_GUIDE = 11;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -121,6 +125,8 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_MD5, "MD5", "对字符串进行MD5加密"));
         allTools.add(new ToolItem(TOOLS_ID_XML_FORMAT, "XML 格式化", "美化和格式化 XML 数据"));
         allTools.add(new ToolItem(TOOLS_ID_JSON_AND_XML_CONVERT, "XML和JSON在线互转", "XML和JSON在线互转"));
+        allTools.add(new ToolItem(TOOLS_ID_REGULAR_EXPRESSION, "正则表达式工具", "对字符串进行正则表达式匹配"));
+        allTools.add(new ToolItem(TOOLS_ID_REGULAR_EXPRESSION_GUIDE, "正则表达式语法速查", "正则表达式语法速查"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -186,6 +192,14 @@ public class SidebarToolPanel extends JPanel {
         else if (TOOLS_ID_JSON_AND_XML_CONVERT.equals(toolItem.getToolsId())) {
             // XML和JSON在线互转
             detailPage.showTool(toolItem.getName(), () -> new JsonAndXmlConvertTool());
+        }
+        else if (TOOLS_ID_REGULAR_EXPRESSION.equals(toolItem.getToolsId())) {
+            // 正则表达式工具
+            detailPage.showTool(toolItem.getName(), () -> new RegularExpressionTool());
+        }
+        else if (TOOLS_ID_REGULAR_EXPRESSION_GUIDE.equals(toolItem.getToolsId())) {
+            // 正则表达式语法速查
+            detailPage.showTool(toolItem.getName(), () -> new QuickLookAtRegularExpressionSyntaxTool());
         }
         else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());
