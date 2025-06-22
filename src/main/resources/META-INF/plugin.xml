@@ -18,6 +18,10 @@
   <li>【New】RSA Encryption/Decryption: Support RSA public/private key encryption and decryption</li>
   <li>【New】XML Formatting: Beautify messy XML data with one click to improve readability</li>
   <li>【New】XML/JSON Conversion: Supports bidirectional conversion between XML and JSON formats</li>
+  <li>【New】Regular Expression Tool: Perform regex matching on strings</li>
+  <li>【New】Quick Regular Expression Syntax Reference: A quick guide to regular expression syntax</li>
+  <li>【New】HTML Special Characters Table: View and use HTML special characters</li>
+  <li>【New】HTTP Status Code Reference: View common HTTP status codes</li>
   <li>【Optimize】Improved UI interaction experience with response feedback prompts</li>
   <li>【Fix】Performance issues under large text input in some tools have been resolved</li>
 </ul>
@@ -29,18 +33,21 @@
   <li>【新增】RSA 加解密工具：支持 RSA 公私钥加解密操作</li>
   <li>【新增】XML 格式化工具：一键美化杂乱的 XML 数据，提升可读性</li>
   <li>【新增】XML/JSON 互转工具：支持 XML 与 JSON 格式的双向转换</li>
+  <li>【新增】正则表达式工具：对字符串进行正则表达式匹配</li>
+  <li>【新增】正则表达式语法速查：快速查阅正则表达式语法</li>
+  <li>【新增】HTML 特殊字符表：查看并使用 HTML 特殊字符</li>
+  <li>【新增】HTTP 状态码参考：查看常见 HTTP 状态码</li>
   <li>【优化】界面交互体验，增加响应反馈提示</li>
   <li>【修复】部分工具在大文本量下的性能问题</li>
 </ul>
 ]]></change-notes>
 
-
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
     <description><![CDATA[
-<h2>Welcome to ToolsBox Plugin</h2>
-<p><strong>ToolsBox</strong> is a multi-functional utility plugin designed for developers, integrated directly into IntelliJ IDEA. It helps you quickly perform common coding conversions, debugging, and formatting tasks during your daily development workflow.</p>
+<h2>Welcome to Tools Box Plugin</h2>
+<p><strong>Tools Box</strong> is a multi-functional utility plugin designed for developers, integrated directly into IntelliJ IDEA. It helps you quickly perform common coding conversions, debugging, and formatting tasks during your daily development workflow.</p>
 
 <h3>Key Features</h3>
 <ul>
@@ -53,6 +60,10 @@
   <li>✅ XML formatting: Beautify messy XML data with one click to improve readability</li>
   <li>✅ XML/JSON conversion: Supports bidirectional conversion between XML and JSON formats</li>
   <li>✅ MD5 hashing: Generate MD5 hash values for strings and verify hashes</li>
+  <li>✅ Regular Expression Tool: Match strings using regular expressions</li>
+  <li>✅ Quick Regular Expression Syntax Reference: Fast access to regex syntax reference</li>
+  <li>✅ HTML Special Characters Table: View and use HTML special characters</li>
+  <li>✅ HTTP Status Code Reference: View commonly used HTTP status codes</li>
   <li>✅ Continuously update more useful tools...</li>
 </ul>
 
@@ -72,8 +83,8 @@
   <li>💬 weChat: dxmcpjl</li>
 </ul>
 
-<h2>欢迎使用 ToolsBox 插件</h2>
-<p><strong>ToolsBox</strong> 是一款专为开发者设计的多功能工具集合插件，集成在 IntelliJ IDEA 中，帮助你在日常开发中快速完成各种编码转换、调试与格式化任务。</p>
+<h2>欢迎使用 Tools Box 插件</h2>
+<p><strong>Tools Box</strong> 是一款专为开发者设计的多功能工具集合插件，集成在 IntelliJ IDEA 中，帮助你在日常开发中快速完成各种编码转换、调试与格式化任务。</p>
 
 <h3>功能列表</h3>
 <ul>
@@ -86,6 +97,10 @@
   <li>✅ XML 格式化：一键美化杂乱的 XML 数据，提升可读性</li>
   <li>✅ XML/JSON 互转：支持 XML 与 JSON 格式的双向转换</li>
   <li>✅ MD5哈希计算：生成字符串的MD5哈希值并支持验证</li>
+  <li>✅ 正则表达式工具：对字符串进行正则表达式匹配</li>
+  <li>✅ 正则表达式语法速查：快速查阅正则表达式语法</li>
+  <li>✅ HTML 特殊字符表：查看并使用 HTML 特殊字符</li>
+  <li>✅ HTTP 状态码参考：查看常见 HTTP 状态码</li>
   <li>✅ 持续更新更多实用工具...</li>
 </ul>
 

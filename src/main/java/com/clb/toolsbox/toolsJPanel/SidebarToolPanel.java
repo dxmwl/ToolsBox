@@ -65,6 +65,11 @@ public class SidebarToolPanel extends JPanel {
 
         topPanel.add(new JLabel("搜索:"));
         topPanel.add(searchField);
+
+        // 新增备注标签
+        JLabel remarkLabel = new JLabel("微信：dxmcpjl");
+        topPanel.add(remarkLabel);
+
         add(topPanel, BorderLayout.NORTH);
 
         // Center Panel: Tool List + Content Switcher
