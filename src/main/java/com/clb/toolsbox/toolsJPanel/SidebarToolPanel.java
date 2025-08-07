@@ -40,6 +40,8 @@ public class SidebarToolPanel extends JPanel {
     private final Integer TOOLS_ID_HTML_SPECIAL_CHARACTERS = 12;
     //http状态码
     private final Integer TOOLS_ID_HTTP_STATUS_CODE = 13;
+    //进制转换工具
+    private final Integer TOOLS_ID_RADIX_CONVERT = 14;
 
 
     private static final String TOOL_LIST = "TOOL_LIST";
@@ -138,6 +140,7 @@ public class SidebarToolPanel extends JPanel {
         allTools.add(new ToolItem(TOOLS_ID_REGULAR_EXPRESSION_GUIDE, "正则表达式语法速查", "正则表达式语法速查"));
         allTools.add(new ToolItem(TOOLS_ID_HTML_SPECIAL_CHARACTERS, "html特殊字符表", "html特殊字符表"));
         allTools.add(new ToolItem(TOOLS_ID_HTTP_STATUS_CODE, "http状态码", "http状态码"));
+        allTools.add(new ToolItem(TOOLS_ID_RADIX_CONVERT, "进制转换工具", "支持二进制、八进制、十进制、十六进制之间的相互转换"));
         // 可继续添加更多工具...
 
         // 初始加载全部工具
@@ -219,6 +222,10 @@ public class SidebarToolPanel extends JPanel {
         else if (TOOLS_ID_HTTP_STATUS_CODE.equals(toolItem.getToolsId())) {
             // http状态码
             detailPage.showTool(toolItem.getName(), () -> new HttpStatusCodeTool());
+        }
+        else if (TOOLS_ID_RADIX_CONVERT.equals(toolItem.getToolsId())) {
+            // 进制转换工具
+            detailPage.showTool(toolItem.getName(), () -> new RadixConvertTool());
         }
         else {
             JOptionPane.showMessageDialog(this, "功能暂未实现: " + toolItem.getName());

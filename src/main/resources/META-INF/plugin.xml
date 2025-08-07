@@ -13,6 +13,7 @@
     <change-notes><![CDATA[
 <h3>What's New in This Version:</h3>
 <ul>
+  <li>【New】Radix Converter: Supports conversion between binary, octal, decimal, and hexadecimal numbers</li>
   <li>【New】Real-time Wage Calculator: Calculate income per second, minute, hour, and day based on monthly wage, work days, and working hours</li>
   <li>【New】AES Encryption/Decryption: Support AES-128/CBC/PKCS5Padding encryption and decryption for strings</li>
   <li>【New】RSA Encryption/Decryption: Support RSA public/private key encryption and decryption</li>
@@ -28,6 +29,7 @@
 
 <h3>本次更新内容：</h3>
 <ul>
+  <li>【新增】进制转换工具：支持二进制、八进制、十进制、十六进制之间的相互转换</li>
   <li>【新增】实时工资计算器：根据月薪、工作天数和每天工时，实时计算每秒/分钟/小时/天的收入</li>
   <li>【新增】AES 加解密工具：支持对字符串进行 AES-128/CBC/PKCS5Padding 加解密</li>
   <li>【新增】RSA 加解密工具：支持 RSA 公私钥加解密操作</li>
@@ -54,6 +56,7 @@
   <li>✅ JSON formatting: Beautify messy JSON data with one click to improve readability</li>
   <li>✅ Base64 encoding/decoding: supports bidirectional conversion between strings and Base64</li>
   <li>✅ Timestamp conversion: Supports the conversion between timestamps and dates, and provides the display of the current time and timestamp</li>
+  <li>✅ Radix converter: Convert between binary, octal, decimal, and hexadecimal numbers</li>
   <li>✅ Real-time salary calculator: Calculate revenue per second, minute, hour, and day in real time based on monthly salary, number of days worked, and hours worked per day</li>
   <li>✅ AES encryption and decryption: AES encrypt and decrypt strings</li>
   <li>✅ RSA encryption and decryption: RSA encryption and decryption of strings</li>
@@ -91,6 +94,7 @@
   <li>✅ JSON 格式化：一键美化杂乱的 JSON 数据，提升可读性</li>
   <li>✅ Base64 编码/解码：支持字符串与 Base64 的双向转换</li>
   <li>✅ 时间戳转换：支持时间戳与日期之间的相互转换，并提供当前时间和时间戳展示</li>
+  <li>✅ 进制转换工具：支持二进制、八进制、十进制、十六进制之间的相互转换</li>
   <li>✅ 实时工资计算器：根据月薪、工作天数及每天工时，实时计算每秒、分钟、小时、天的收入</li>
   <li>✅ AES加解密：对字符串进行AES加解密</li>
   <li>✅ RSA加解密：对字符串进行RSA加解密</li>
