@@ -1,27 +1,36 @@
 plugins {
     id("java")
     id("org.jetbrains.kotlin.jvm") version "1.9.24"
-    id("org.jetbrains.intellij") version "1.17.3"
+    id("org.jetbrains.intellij.platform") version "2.7.0"
 }
 
 group = "com.clb"
-version = "1.5.0"
+version = "1.5.1"
 
 repositories {
     mavenCentral()
+    intellijPlatform {
+        defaultRepositories()
+    }
 }
 
 // Configure Gradle IntelliJ Plugin
-// Read more: https://plugins.jetbrains.com/docs/intellij/tools-gradle-intellij-plugin.html
-intellij {
-    version.set("2024.2.6")
-    type.set("IU") // Target IDE Platform
+// Read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin.html
+dependencies {
+    intellijPlatform {
+        create("IU", "2025.3")
+        plugins(listOf(/* Plugin Dependencies */))
+        instrumentationTools()
+    }
+    
+    implementation("org.json:json:20210307")
+}
 
-    plugins.set(listOf(/* Plugin Dependencies */))
+intellijPlatform {
+    buildSearchableOptions = false
 }
 
 tasks {
-    // Set the JVM compatibility versions
     withType<JavaCompile> {
         sourceCompatibility = "17"
         targetCompatibility = "17"
@@ -31,25 +40,30 @@ tasks {
     }
 
     patchPluginXml {
-        sinceBuild.set("232")
-        untilBuild.set("252.*")
+        sinceBuild = "232"
+        untilBuild = "253.*"
     }
 
     signPlugin {
-        certificateChain.set(System.getenv("CERTIFICATE_CHAIN"))
-        privateKey.set(System.getenv("PRIVATE_KEY"))
-        password.set(System.getenv("PRIVATE_KEY_PASSWORD"))
+        certificateChain = System.getenv("CERTIFICATE_CHAIN")
+        privateKey = System.getenv("PRIVATE_KEY")
+        password = System.getenv("PRIVATE_KEY_PASSWORD")
     }
 
     publishPlugin {
-        token.set(System.getenv("PUBLISH_TOKEN"))
+        token = System.getenv("PUBLISH_TOKEN")
     }
 
     jar {
-        // 打包所有 runtimeClasspath 中的依赖进插件 JAR
         from(configurations.runtimeClasspath.get().map { if (it.isDirectory) it else zipTree(it) })
     }
-}
-dependencies {
-    implementation("org.json:json:20210307")
+    
+    // 禁用 initializeIntelliJPlatformPlugin 任务（如果存在）
+    afterEvaluate {
+        if (tasks.findByName("initializeIntelliJPlatformPlugin") != null) {
+            named("initializeIntelliJPlatformPlugin") {
+                enabled = false
+            }
+        }
+    }
 }

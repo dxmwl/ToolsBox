@@ -12,6 +12,53 @@
 |-------------------------------|-------------------------------|-------------------------------|
 | ![输入图片说明](pictures/img_3.png) |                               |                               |
 
+## 开发指南
+
+### 运行项目
+
+要运行和测试插件，您可以使用以下命令：
+
+```bash
+./gradlew runIde
+```
+这将启动一个独立的 IntelliJ IDEA 实例，并自动安装您的插件以供测试。
+如果您遇到任何与 Gradle 兼容性相关的问题，可以尝试添加 --no-daemon 参数：
+
+```
+./gradlew runIde --no-daemon
+```
+
+### 打包项目
+
+### 构建插件
+
+要构建插件，您可以使用以下命令：
+
+```
+./gradlew buildPlugin
+```
+构建完成后，插件的 ZIP 包将位于 build/distributions 目录中，例如 ToolsBox-1.5.1.zip。
+如果您只想构建插件 JAR 文件而不打包成 ZIP，可以使用：
+
+```
+./gradlew jar
+```
+
+生成的 JAR 文件将位于 build/libs 目录中。
+
+### 发布插件
+
+要发布插件到 JetBrains Marketplace，配置好环境变量后运行：
+
+```
+./gradlew publishPlugin
+```
+
+需要设置以下环境变量：
+- CERTIFICATE_CHAIN - 证书链
+- PRIVATE_KEY - 私钥
+- PRIVATE_KEY_PASSWORD - 私钥密码
+- PUBLISH_TOKEN - 发布令牌
 
 #### 作者的其他项目
 - [友你](https://sj.qq.com/appdetail/com.youni.mobile) 友你是一款征婚交友APP,在这里,你可以把你的真实信息登记下来,系统会根据您的信息,为您匹配最合适的TA,友你集交友、恋爱于一身，通过在线匹配，解决陌生人社交破冰难题，打造更真实的恋爱社区。
